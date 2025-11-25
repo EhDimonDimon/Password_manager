@@ -1,0 +1,32 @@
+[
+   {
+      "login": "ADMIN_1",
+      "password": "123",
+      "site": "ya.ru"
+   },
+   {
+      "login": "Pink",
+      "password": "123",
+      "site": "google.com"
+   },
+   {
+      "login": "GDY",
+      "password": "123",
+      "site": "gmail.com"
+   },
+   {
+      "login": "admin",
+      "password": "eL2j!YEn",
+      "site": "mail.ru"
+   },
+   {
+      "login": "Elephant",
+      "password": "321",
+      "site": "google.com"
+   },
+   {
+      "login": "Dmitrii",
+      "password": "eXMCJDFgwZ1aFd!0nB?3nu0tD9kj",
+      "site": "HH.ru"
+   }
+]
